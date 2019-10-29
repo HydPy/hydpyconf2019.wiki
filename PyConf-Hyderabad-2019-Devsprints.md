@@ -1,0 +1,10 @@
+# PyConf Hyderabad 2019 Devsprints
+
+PyConf Hyderabad is the biggest gathering of Pythonistas and Open Source developers in Hyderabad. But whats a Tech Conference without getting your hands dirty writing some Code. So for all the developers and open source enthusisats we are pleased to announce **DevSprints at PyConf Hyderabad** for the very first time.
+
+During Devsprints, mentors/contributors of OSS projects guide participants through the end-to-end process of OSS contribution, right from setting up build environments, to developing and testing code, to submitting patches for bugs. If you are stuck, mentors are all available to help you figure out issues and get you back up and running! From past experiences, we’ve seen a lot of people start off contributing to OSS through Devsprints and later go on to become regular contributors to various projects across the web.
+
+If you are a contributor or have been involved in maintenance of any Open source project, please come forward and add a project in this wiki. This project can be any interesting Open source project which is based on Python. Ideally, you should have a history with the project through previous code commits. Your responsibility will be to help your team set up their development environment, list out beginner friendly bugs, and guide them on any problems they face during the event. Just edit the table below to add your Project.
+
+Project Name | Description | Maintainer/Contributor Details | Project links | Setup instructions link if any |
+-------------|-------------|--------------------------------|---------------|--------------------------------|
