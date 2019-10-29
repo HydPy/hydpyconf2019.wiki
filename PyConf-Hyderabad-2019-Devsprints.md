@@ -18,4 +18,4 @@ If you are a contributor or have been involved in maintenance of any Open source
 
 Project Name/Logo | Description | Maintainer/Contributor Details | Project links | Setup instructions link if any |
 -------------|-------------|--------------------------------|---------------|--------------------------------|
-![HydPy](http://www.hydpy.org/assets/img/hydpy.png) | CMS of HydPy Meetups | Ananya Maiti, GitHub: [ananyo2012](https://github.com/ananyo2012) | https://github.com/HydPy | |
+![HydPy](https://pbs.twimg.com/profile_images/1182009528633544704/8Lrtj_27_400x400.jpg) | CMS of HydPy Meetups | Ananya Maiti, GitHub: [ananyo2012](https://github.com/ananyo2012) | https://github.com/HydPy | |
