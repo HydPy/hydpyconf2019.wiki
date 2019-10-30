@@ -1,4 +1,4 @@
-# PyConf Hyderabad 2019 Devsprints
+# PyConf Hyderabad 2019 Devsprint
 
 PyConf Hyderabad is the biggest gathering of Pythonistas and Open Source developers in Hyderabad. But whats a Tech Conference without getting your hands dirty writing some Code. So for all the developers and open source enthusisats we are pleased to announce **DevSprints at PyConf Hyderabad** for the very first time.
 
