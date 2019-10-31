@@ -12,11 +12,17 @@ Devsprints will be running parallel to workshops in the Devsprint rooms on **7th
 ## Tickets
 If you want to attend a Devsprint please purchase a _Workshop and Devsprint ticket_ at [this link](https://www.townscript.com/e/pyconf-hyderabad-2019/booking). It will give you full day access to any Workshop/Devsprint of your choice. Lunch and Tea is included in this ticket.
 
-## Projects
+## Submit a Project
 
-If you are a contributor or have been involved in maintenance of any Open source project, please come forward and add a project in this wiki. This project can be any interesting Open source project which is based on Python. Ideally, you should have a history with the project through previous code commits. Your responsibility will be to help your team set up their development environment, list out beginner friendly bugs, and guide them on any problems they face during the event. Just edit the table below using the [edit link](https://github.com/HydPy/hydpyconf2019/wiki/PyConf-Hyderabad-2019-Devsprint/_edit) to add your Project.
+If you are a contributor or have been involved in maintenance of any Open source project, please come forward and add a project in this wiki. This project can be any interesting Open source project which is based on Python. Ideally, you should have a history with the project through previous code commits. Your responsibility will be to help your team set up their development environment, list out beginner friendly bugs, and guide them on any problems they face during the event. 
+
+### How to add a Project ?
+
+Just edit the **Projects** table below using the [edit link](https://github.com/HydPy/hydpyconf2019/wiki/PyConf-Hyderabad-2019-Devsprint/_edit) to add your Project.
 
 _Note: You need to be logged into your GitHub account to edit the page_
+
+## Projects
 
 Project Name/Logo | Description | Maintainer/Contributor Details | Project links | Setup instructions link if any |
 -------------|-------------|--------------------------------|---------------|--------------------------------|
