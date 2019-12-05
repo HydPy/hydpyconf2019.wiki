@@ -31,3 +31,4 @@ pip | The Python Package Installer | Pradyun Gedam ([@pradyunsg](https://github.
 Flask-REST-Container | A REST server boilerplate for basic CRUD operations on containers | Mayank Pathak ([onlinejudge95]( https://github.com/onlinejudge95)) | https://github.com/onlinejudge95/Flask-REST-Container | [README.md](https://github.com/onlinejudge95/Flask-REST-Container/blob/master/README.md)
 Vulture | Identify dead/unused Python code | [Rahul Jha (@RJ722)](https://github.com/rj722) | https://github.com/jendrikseipp/vulture | [Vulture - CONTRIBUTING.rst](https://github.com/jendrikseipp/vulture/blob/master/CONTRIBUTING.rst) | |
 Linkstatus | Simple text/ markdown links status checker | [Chandan Kumar (@raukadah)](https://github.com/raukadah) | https://github.com/pythonpune/linkstatus
+TwitterStreaming | Streaming and crawling Twitter data using API | Anurag K Github: [anurag-cser](https://github.com/anurag-cser) | https://github.com/anurag-cser/twitter-streaming
