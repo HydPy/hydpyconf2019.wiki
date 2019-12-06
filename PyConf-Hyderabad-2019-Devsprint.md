@@ -21,9 +21,9 @@ Time | Agenda
 11 AM - 11.30 AM | Tea Break
 11.30 AM - 1 PM | Morning Sprint Session <br> (Pick up an issue, start working on it)
 1 PM - 2 PM | Lunch
-2 PM - 3.30 PM | Evening Working Session <br> (Continue working on issue)
+2 PM - 3.30 PM | Evening Sprint Session <br> (Continue working on issue)
 3.30 PM - 4 PM | Tea Break
-4 PM - 5 PM | Evening Working Session <br> (Final touches, make a patch/PR)
+4 PM - 5 PM | Evening Sprint Session <br> (Final touches, make a patch/PR)
 5 PM - 5.30 PM | Wrap up - Project report by Mentors
 
 ## Submit a Project
