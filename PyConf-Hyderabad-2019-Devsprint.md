@@ -40,7 +40,6 @@ _Note: You need to be logged into your GitHub account to edit the page_
 
 Project Name/Logo | Description | Maintainer/Contributor Details (Please provide email id) | Project links | Setup instructions link if any |
 -------------|-------------|--------------------------------|---------------|--------------------------------|
-![HydPy](https://pbs.twimg.com/profile_images/1182009528633544704/8Lrtj_27_400x400.jpg) | CMS of HydPy Meetups | Ananya Maiti, GitHub: [ananyo2012](https://github.com/ananyo2012) | https://github.com/HydPy | |
 pip | The Python Package Installer | Pradyun Gedam ([@pradyunsg](https://github.com/pradyunsg)) | https://github.com/pypa/pip | https://pip.pypa.io/en/latest/development/getting-started/ | |
 Flask-REST-Container | A REST server boilerplate for basic CRUD operations on containers | Mayank Pathak ([onlinejudge95]( https://github.com/onlinejudge95)) | https://github.com/onlinejudge95/Flask-REST-Container | [README.md](https://github.com/onlinejudge95/Flask-REST-Container/blob/master/README.md)
 Vulture | Identify dead/unused Python code | [Rahul Jha (@RJ722)](https://github.com/rj722) | https://github.com/jendrikseipp/vulture | [Vulture - CONTRIBUTING.rst](https://github.com/jendrikseipp/vulture/blob/master/CONTRIBUTING.rst) | |
