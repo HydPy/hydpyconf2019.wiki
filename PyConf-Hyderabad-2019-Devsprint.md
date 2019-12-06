@@ -12,6 +12,20 @@ Devsprints will be running parallel to workshops in the Devsprint rooms on **7th
 ## Tickets
 If you want to attend a Devsprint please purchase a _Workshop and Devsprint ticket_ at [this link](https://www.townscript.com/e/pyconf-hyderabad-2019/booking). It will give you full day access to any Workshop/Devsprint of your choice. Lunch and Tea is included in this ticket.
 
+## Schedule
+
+Time | Agenda
+-----|-------
+9.30 AM - 10 AM | Introduction/Presentation by Mentors
+10 AM - 11.30 AM | Morning Sprint Session <br> (Read Development Doc, Setup Project)
+11 AM - 11.30 AM | Tea Break
+11.30 AM - 1 PM | Morning Sprint Session <br> (Pick up an issue, start working on it)
+1 PM - 2 PM | Lunch
+2 PM - 3.30 PM | Evening Working Session <br> (Continue working on issue)
+3.30 PM - 4 PM | Tea Break
+4 PM - 5 PM | Evening Working Session <br> (Final touches, make a patch/PR)
+5 PM - 5.30 PM | Wrap up - Project report by Mentors
+
 ## Submit a Project
 
 If you are a contributor or have been involved in maintenance of any Open source project, please come forward and add a project in this wiki. This project can be any interesting Open source project which is based on Python. Ideally, you should have a history with the project through previous code commits. Your responsibility will be to help your team set up their development environment, list out beginner friendly bugs, and guide them on any problems they face during the event. 
