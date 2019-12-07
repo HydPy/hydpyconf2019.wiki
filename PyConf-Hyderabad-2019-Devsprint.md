@@ -38,7 +38,7 @@ _Note: You need to be logged into your GitHub account to edit the page_
 
 ## Projects
 
-Link to updated Projects page - bit.ly/hydpy-sprints-2019
+**Link to updated Projects page - https://bit.ly/hydpy-sprints-2019**
 
 Project Name/Logo | Description | Maintainer/Contributor Details (Please provide email id) | Project links | Setup instructions link if any |
 -------------|-------------|--------------------------------|---------------|--------------------------------|
